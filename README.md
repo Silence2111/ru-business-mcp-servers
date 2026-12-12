@@ -1,8 +1,8 @@
-# Russian Business & SaaS Remote MCP Servers (15 Public Endpoints)
+# Russian Business, SaaS & Consumer Remote MCP Servers (21 Public Endpoints)
 
-A collection of **15 free, public, read-only remote Model Context Protocol (MCP)** servers (Streamable HTTP, no authentication required) for Russian finance, procurement, marketplaces, logistics, recruiting, marketing, and SaaS calculators. All servers are published in the [Official MCP Registry](https://registry.modelcontextprotocol.io).
+A collection of **21 free, public, read-only remote Model Context Protocol (MCP)** servers (Streamable HTTP, no authentication required) covering Russian finance, 44-FZ/223-FZ procurement, marketplaces (WB/Ozon), AI API pricing, wholesale tax, real estate (214-FZ), recruiting, education, telecom, travel, and SaaS calculators. All 21 servers are active in the [Official MCP Registry](https://registry.modelcontextprotocol.io).
 
-## Available Remote MCP Servers
+## Flagship & Industry MCP Servers (10)
 
 | Registry ID | Domain | Endpoint | Focus & Tools |
 |---|---|---|---|
@@ -10,6 +10,17 @@ A collection of **15 free, public, read-only remote Model Context Protocol (MCP)
 | `ru.apispot/apispot` | [apispot.ru](https://apispot.ru) | `https://apispot.ru/mcp` | 460+ AI API models in RUB (Claude, GPT, Gemini, DeepSeek), chatbot cost & SDK setup |
 | `ru.lakitender/lakitender` | [lakitender.ru](https://lakitender.ru) | `https://lakitender.ru/mcp` | 44-FZ / 223-FZ law lookup, Art. 37 anti-dumping, bid/contract security, 2026 business grants |
 | `ru.pyatitonka/pyatitonka` | [pyatitonka.ru](https://pyatitonka.ru) | `https://pyatitonka.ru/mcp` | 270+ Russian commercial trucks (3.5t–12t) in stock, RUB price stats, leasing calculator |
+| `ru.klyuchgrad/klyuchgrad` | [klyuchgrad.ru](https://klyuchgrad.ru) | `https://klyuchgrad.ru/mcp` | 214-FZ developer delay penalty calculator & EISZHS new-build due diligence checklist |
+| `ru.fulfek/fulfek` | [fulfek.ru](https://fulfek.ru) | `https://fulfek.ru/mcp` | GOST 7.32-2017 academic formatting checklists & thesis structure planner |
+| `ru.naimspot/naimspot` | [naimspot.ru](https://naimspot.ru) | `https://naimspot.ru/mcp` | 2026 Russian progressive NDFL (13%–22%) gross-to-net salary & payroll calculator |
+| `ru.podklik/podklik` | [podklik.ru](https://podklik.ru) | `https://podklik.ru/mcp` | Home internet bandwidth recommender & true 12-month tariff cost calculator |
+| `ru.vuzli/vuzli` | [vuzli.ru](https://vuzli.ru) | `https://vuzli.ru/mcp` | Russian EGE admission score calculator with bonus achievements & passing score check |
+| `ru.letrik/letrik` | [letrik.ru](https://letrik.ru) | `https://letrik.ru/mcp` | Dagestan road trip itinerary & budget calculator (Sulak Canyon, Gunib, Derbent) |
+
+## B2B & SaaS MCP Servers (11)
+
+| Registry ID | Domain | Endpoint | Focus & Tools |
+|---|---|---|---|
 | `ru.merpi/merpi` | [merpi.ru](https://merpi.ru) | `https://merpi.ru/mcp` | Wildberries & Ozon unit economics, 289-FZ fee dispute checklists, compensation estimator |
 | `ru.stokfin/stokfin` | [stokfin.ru](https://stokfin.ru) | `https://stokfin.ru/mcp` | 2026 Russian USN+VAT (5%/7% vs 22%) comparison, wholesale margin, deferred payment cost |
 | `ru.ratespot/ratespot` | [ratespot.ru](https://ratespot.ru) | `https://ratespot.ru/mcp` | Yandex Maps & 2GIS rating growth calculator, negative review templates, appeal checklists |
@@ -31,7 +42,7 @@ A collection of **15 free, public, read-only remote Model Context Protocol (MCP)
     "apispot":    { "type": "http", "url": "https://apispot.ru/mcp" },
     "lakitender": { "type": "http", "url": "https://lakitender.ru/mcp" },
     "merpi":      { "type": "http", "url": "https://merpi.ru/mcp" },
-    "stokfin":    { "type": "http", "url": "https://stokfin.ru/mcp" }
+    "klyuchgrad": { "type": "http", "url": "https://klyuchgrad.ru/mcp" }
   }
 }
 ```

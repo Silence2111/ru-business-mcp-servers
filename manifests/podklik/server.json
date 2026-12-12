@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.podklik/podklik",
+  "title": "Podklik — Home Internet Speed & Promo Tariff Cost",
+  "description": "Home internet bandwidth recommender and true 12-month tariff cost calculator after promo.",
+  "version": "1.0.0",
+  "websiteUrl": "https://podklik.ru",
+  "remotes": [{ "type": "streamable-http", "url": "https://podklik.ru/mcp" }]
+}

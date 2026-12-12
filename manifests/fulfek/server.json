@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.fulfek/fulfek",
+  "title": "Fulfek — GOST 7.32-2017 Academic Formatting Tools",
+  "description": "Russian GOST 7.32-2017 formatting checklists and structure planner for theses and coursework.",
+  "version": "1.0.0",
+  "websiteUrl": "https://fulfek.ru",
+  "remotes": [{ "type": "streamable-http", "url": "https://fulfek.ru/mcp" }]
+}

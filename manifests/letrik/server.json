@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.letrik/letrik",
+  "title": "Letrik — Dagestan Road Trip Budget & Itinerary",
+  "description": "Dagestan road trip itinerary builder and budget calculator (Sulak Canyon, Gunib, Derbent).",
+  "version": "1.0.0",
+  "websiteUrl": "https://letrik.ru",
+  "remotes": [{ "type": "streamable-http", "url": "https://letrik.ru/mcp" }]
+}

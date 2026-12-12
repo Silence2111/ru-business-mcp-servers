@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.naimspot/naimspot",
+  "title": "Naimspot — Russian 2026 Salary & Progressive NDFL",
+  "description": "2026 Russian progressive NDFL (13%-22%) gross-to-net salary and employer payroll calculator.",
+  "version": "1.0.0",
+  "websiteUrl": "https://naimspot.ru",
+  "remotes": [{ "type": "streamable-http", "url": "https://naimspot.ru/mcp" }]
+}

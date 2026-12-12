@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.vuzli/vuzli",
+  "title": "Vuzli — Russian EGE Score & University Admission",
+  "description": "Russian EGE admission score calculator with bonus achievements and passing score check.",
+  "version": "1.0.0",
+  "websiteUrl": "https://vuzli.ru",
+  "remotes": [{ "type": "streamable-http", "url": "https://vuzli.ru/mcp" }]
+}
