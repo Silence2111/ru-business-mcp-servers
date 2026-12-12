@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.ledesk/ledesk",
+  "title": "Ledesk — Messenger Autofunnels & Lead Response ROI",
+  "description": "Messenger funnel templates and lost-revenue calculator for slow Telegram/WhatsApp replies.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ledesk.ru",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ledesk.ru/mcp"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.eichish/eichish",
+  "title": "Eichish — Russian IT Recruiting & Hiring Cost Tools",
+  "description": "IT developer hiring cost estimator and high-converting tech vacancy checklist for Russia.",
+  "version": "1.0.0",
+  "websiteUrl": "https://eichish.ru",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://eichish.ru/mcp"
+    }
+  ]
+}

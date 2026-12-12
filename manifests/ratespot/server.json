@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.ratespot/ratespot",
+  "title": "RateSpot — Yandex Maps & 2GIS Reputation Tools",
+  "description": "Rating growth calculator, negative review reply templates, and fake review appeal checklists.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ratespot.ru",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ratespot.ru/mcp"
+    }
+  ]
+}

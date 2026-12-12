@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.merpi/merpi",
+  "title": "Merpi — Wildberries & Ozon Unit Economics & 289-FZ Claims",
+  "description": "Unit economics, 289-FZ fee dispute checklists, and compensation estimates for WB/Ozon sellers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://merpi.ru",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://merpi.ru/mcp"
+    }
+  ]
+}

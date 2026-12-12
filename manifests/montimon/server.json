@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.montimon/montimon",
+  "title": "Monti — AI Short-Form Video Editing & Retention",
+  "description": "AI video editing ROI calculator and 9:16 retention checklists for Shorts, Reels, and Dzen.",
+  "version": "1.0.0",
+  "websiteUrl": "https://montimon.ru",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://montimon.ru/mcp"
+    }
+  ]
+}

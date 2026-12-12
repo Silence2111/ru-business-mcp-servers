@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.traffdex/traffdex",
+  "title": "Traffdex — ROMI, CAC & Telegram Ads Calculators",
+  "description": "Marketing unit economics (ROMI, ROAS, CPL, CAC) and Telegram Ads reach & subscriber forecast.",
+  "version": "1.0.0",
+  "websiteUrl": "https://traffdex.ru",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://traffdex.ru/mcp"
+    }
+  ]
+}

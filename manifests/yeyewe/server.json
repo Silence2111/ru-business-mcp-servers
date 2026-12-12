@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.yeyewe/yeyewe",
+  "title": "Yeyewe — UGC Creators & Marketplace Sellers ROI",
+  "description": "UGC micro-influencer campaign CPM, cost-per-order and ROI calculator for WB/Ozon sellers.",
+  "version": "1.0.0",
+  "websiteUrl": "https://yeyewe.ru",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://yeyewe.ru/mcp"
+    }
+  ]
+}

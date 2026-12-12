@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "ru.ulovtrends/ulovtrends",
+  "title": "Ulov — Emerging Trends & Niche Radar",
+  "description": "Evaluate emerging Russian product and search trends by demand growth and competition.",
+  "version": "1.0.0",
+  "websiteUrl": "https://ulovtrends.ru",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://ulovtrends.ru/mcp"
+    }
+  ]
+}
